@@ -1,0 +1,502 @@
+{
+  "note": "Curated public-domain sacred art (all works pre-1900 or artist long dead; PD worldwide). 'search' is the Wikimedia Commons query used to locate the file.",
+  "images": [
+    {
+      "file": "creation-of-adam",
+      "search": "Michelangelo Creation of Adam Sistine ceiling",
+      "title": "The Creation of Adam",
+      "artist": "Michelangelo",
+      "year": "c. 1512"
+    },
+    {
+      "file": "crossing-red-sea",
+      "search": "Nicolas Poussin Crossing of the Red Sea",
+      "title": "The Crossing of the Red Sea",
+      "artist": "Nicolas Poussin",
+      "year": "c. 1634"
+    },
+    {
+      "file": "scapegoat",
+      "search": "William Holman Hunt The Scapegoat",
+      "title": "The Scapegoat",
+      "artist": "William Holman Hunt",
+      "year": "1854"
+    },
+    {
+      "file": "brazen-serpent",
+      "search": "Anthony van Dyck Brazen Serpent Moses",
+      "title": "Moses and the Brazen Serpent",
+      "artist": "Studio of Anthony van Dyck",
+      "year": "c. 1620"
+    },
+    {
+      "file": "moses-tablets",
+      "search": "Rembrandt Moses with the Ten Commandments tablets",
+      "title": "Moses with the Tablets of the Law",
+      "artist": "Rembrandt",
+      "year": "1659"
+    },
+    {
+      "file": "joshua-sun",
+      "search": "John Martin Joshua Commanding the Sun to Stand Still",
+      "title": "Joshua Commanding the Sun to Stand Still upon Gibeon",
+      "artist": "John Martin",
+      "year": "1816"
+    },
+    {
+      "file": "samson-delilah",
+      "search": "Rubens Samson and Delilah National Gallery",
+      "title": "Samson and Delilah",
+      "artist": "Peter Paul Rubens",
+      "year": "c. 1609"
+    },
+    {
+      "file": "ruth-field",
+      "search": "Julius Schnorr von Carolsfeld Ruth in Boaz field",
+      "title": "Ruth in Boaz's Field",
+      "artist": "Julius Schnorr von Carolsfeld",
+      "year": "1828"
+    },
+    {
+      "file": "saul-david",
+      "search": "Rembrandt Saul and David Mauritshuis",
+      "title": "Saul and David",
+      "artist": "Rembrandt",
+      "year": "c. 1655"
+    },
+    {
+      "file": "david-harp",
+      "search": "Gerard van Honthorst King David Playing the Harp",
+      "title": "King David Playing the Harp",
+      "artist": "Gerard van Honthorst",
+      "year": "1622"
+    },
+    {
+      "file": "judgment-solomon",
+      "search": "Nicolas Poussin Judgment Solomon WGA",
+      "title": "The Judgment of Solomon",
+      "artist": "Nicolas Poussin",
+      "year": "1649"
+    },
+    {
+      "file": "elijah-chariot",
+      "search": "Elijah taken up chariot of fire painting",
+      "title": "The Ascension of Elijah",
+      "artist": "Juan de Valdés Leal (attr.)",
+      "year": "17th c.",
+      "verify": true
+    },
+    {
+      "file": "rebuilding-temple",
+      "search": "Gustave Doré rebuilding of the temple Ezra",
+      "title": "The Rebuilding of the Temple",
+      "artist": "Gustave Doré",
+      "year": "1866"
+    },
+    {
+      "file": "tobias-angel",
+      "search": "Verrocchio Tobias and the Angel National Gallery",
+      "title": "Tobias and the Angel",
+      "artist": "Workshop of Andrea del Verrocchio",
+      "year": "c. 1470–1475"
+    },
+    {
+      "file": "judith",
+      "search": "August Riedel Judith 1840",
+      "title": "Judith",
+      "artist": "August Riedel",
+      "year": "1840"
+    },
+    {
+      "file": "esther",
+      "search": "Artemisia Gentileschi Esther before Ahasuerus",
+      "title": "Esther before Ahasuerus",
+      "artist": "Artemisia Gentileschi",
+      "year": "c. 1628–1635"
+    },
+    {
+      "file": "job",
+      "search": "Léon Bonnat Job 1880",
+      "title": "Job",
+      "artist": "Léon Bonnat",
+      "year": "1880"
+    },
+    {
+      "file": "vanitas",
+      "search": "Pieter Claesz Vanitas Still Life 1630",
+      "title": "Vanitas Still Life",
+      "artist": "Pieter Claesz",
+      "year": "1630"
+    },
+    {
+      "file": "the-beloved",
+      "search": "Rossetti The Beloved The Bride Tate",
+      "title": "The Beloved ('The Bride')",
+      "artist": "Dante Gabriel Rossetti",
+      "year": "1865–66"
+    },
+    {
+      "file": "divine-wisdom",
+      "search": "Andrea Sacchi Allegory of Divine Wisdom",
+      "title": "Allegory of Divine Wisdom",
+      "artist": "Andrea Sacchi",
+      "year": "c. 1629–1633",
+      "verify": true
+    },
+    {
+      "file": "isaiah-sistine",
+      "search": "Michelangelo prophet Isaiah Sistine",
+      "title": "The Prophet Isaiah (Sistine Chapel)",
+      "artist": "Michelangelo",
+      "year": "c. 1509"
+    },
+    {
+      "file": "jeremiah-lamenting",
+      "search": "Rembrandt Jeremiah Lamenting the Destruction of Jerusalem",
+      "title": "Jeremiah Lamenting the Destruction of Jerusalem",
+      "artist": "Rembrandt",
+      "year": "1630"
+    },
+    {
+      "file": "ezekiel-vision",
+      "search": "Raphael Vision of Ezekiel Pitti",
+      "title": "The Vision of Ezekiel",
+      "artist": "Raphael",
+      "year": "c. 1518"
+    },
+    {
+      "file": "daniel-lions",
+      "search": "Rubens Daniel in the Lions' Den",
+      "title": "Daniel in the Lions' Den",
+      "artist": "Peter Paul Rubens",
+      "year": "c. 1615"
+    },
+    {
+      "file": "jonah-whale",
+      "search": "Pieter Lastman Jonah and the Whale",
+      "title": "Jonah and the Whale",
+      "artist": "Pieter Lastman",
+      "year": "1621"
+    },
+    {
+      "file": "joel-sistine",
+      "search": "Michelangelo prophet Joel Sistine",
+      "title": "The Prophet Joel (Sistine Chapel)",
+      "artist": "Michelangelo",
+      "year": "c. 1509"
+    },
+    {
+      "file": "zechariah-sistine",
+      "search": "Michelangelo prophet Zechariah Sistine",
+      "title": "The Prophet Zechariah (Sistine Chapel)",
+      "artist": "Michelangelo",
+      "year": "c. 1509"
+    },
+    {
+      "file": "jeremiah-sistine",
+      "search": "Michelangelo prophet Jeremiah Sistine",
+      "title": "The Prophet Jeremiah (Sistine Chapel)",
+      "artist": "Michelangelo",
+      "year": "c. 1511"
+    },
+    {
+      "file": "maccabeus-triumph",
+      "search": "Mattathias and the Apostate Dore",
+      "title": "Mattathias and the Apostate",
+      "artist": "Gustave Doré",
+      "year": "1866"
+    },
+    {
+      "file": "inspiration-matthew",
+      "search": "Caravaggio Inspiration of Saint Matthew",
+      "title": "The Inspiration of Saint Matthew",
+      "artist": "Caravaggio",
+      "year": "1602"
+    },
+    {
+      "file": "storm-galilee",
+      "search": "Rembrandt Christ in the Storm on the Sea of Galilee",
+      "title": "Christ in the Storm on the Sea of Galilee",
+      "artist": "Rembrandt",
+      "year": "1633"
+    },
+    {
+      "file": "annunciation",
+      "search": "Fra Angelico Annunciation Prado",
+      "title": "The Annunciation",
+      "artist": "Fra Angelico",
+      "year": "c. 1426"
+    },
+    {
+      "file": "last-supper",
+      "search": "Leonardo da Vinci Last Supper high resolution",
+      "title": "The Last Supper",
+      "artist": "Leonardo da Vinci",
+      "year": "c. 1495–1498"
+    },
+    {
+      "file": "pentecost",
+      "search": "Jean Restout Pentecost Louvre",
+      "title": "Pentecost",
+      "artist": "Jean II Restout",
+      "year": "1732"
+    },
+    {
+      "file": "conversion-paul",
+      "search": "Caravaggio Conversion on the Way to Damascus",
+      "title": "The Conversion of Saint Paul",
+      "artist": "Caravaggio",
+      "year": "1601"
+    },
+    {
+      "file": "paul-writing",
+      "search": "Valentin de Boulogne Saint Paul Writing His Epistles",
+      "title": "Saint Paul Writing His Epistles",
+      "artist": "Valentin de Boulogne",
+      "year": "c. 1618–1620"
+    },
+    {
+      "file": "paul-prison",
+      "search": "Rembrandt Apostle Paul in Prison 1627",
+      "title": "The Apostle Paul in Prison",
+      "artist": "Rembrandt",
+      "year": "1627"
+    },
+    {
+      "file": "mystic-lamb",
+      "search": "Ghent Altarpiece Adoration of the Mystic Lamb van Eyck",
+      "title": "The Adoration of the Mystic Lamb (Ghent Altarpiece)",
+      "artist": "Jan and Hubert van Eyck",
+      "year": "1432"
+    },
+    {
+      "file": "four-apostles",
+      "search": "Albrecht Dürer Four Apostles",
+      "title": "The Four Apostles",
+      "artist": "Albrecht Dürer",
+      "year": "1526"
+    },
+    {
+      "file": "tears-peter",
+      "search": "El Greco Tears of Saint Peter",
+      "title": "The Tears of Saint Peter",
+      "artist": "El Greco",
+      "year": "c. 1580–1589"
+    },
+    {
+      "file": "john-evangelist",
+      "search": "El Greco Saint John the Evangelist Prado",
+      "title": "Saint John the Evangelist",
+      "artist": "El Greco",
+      "year": "c. 1605"
+    },
+    {
+      "file": "last-judgment",
+      "search": "Fra Angelico Last Judgment",
+      "title": "The Last Judgment",
+      "artist": "Fra Angelico",
+      "year": "c. 1425–1430"
+    },
+    {
+      "file": "visitation",
+      "search": "Mariotto Albertinelli Visitation Uffizi",
+      "title": "The Visitation",
+      "artist": "Mariotto Albertinelli",
+      "year": "1503"
+    },
+    {
+      "file": "adoration-shepherds",
+      "search": "Gerard van Honthorst Adoration of the Shepherds",
+      "title": "Adoration of the Shepherds",
+      "artist": "Gerard van Honthorst",
+      "year": "1622"
+    },
+    {
+      "file": "simeon-temple",
+      "search": "Rembrandt Simeon's Song of Praise 1631",
+      "title": "Simeon's Song of Praise",
+      "artist": "Rembrandt",
+      "year": "1631"
+    },
+    {
+      "file": "finding-temple",
+      "search": "William Holman Hunt Finding of the Saviour in the Temple",
+      "title": "The Finding of the Saviour in the Temple",
+      "artist": "William Holman Hunt",
+      "year": "1860"
+    },
+    {
+      "file": "gethsemane",
+      "search": "Heinrich Hofmann Christ in Gethsemane 1886",
+      "title": "Christ in Gethsemane",
+      "artist": "Heinrich Hofmann",
+      "year": "1886"
+    },
+    {
+      "file": "flagellation",
+      "search": "Bouguereau Flagellation of Our Lord",
+      "title": "The Flagellation of Our Lord Jesus Christ",
+      "artist": "William-Adolphe Bouguereau",
+      "year": "1880"
+    },
+    {
+      "file": "crowning-thorns",
+      "search": "Caravaggio Crowning with Thorns Vienna",
+      "title": "The Crowning with Thorns",
+      "artist": "Caravaggio",
+      "year": "c. 1603"
+    },
+    {
+      "file": "way-calvary",
+      "search": "Raphael Christ Falling on the Way to Calvary Spasimo",
+      "title": "Christ Falling on the Way to Calvary (Lo Spasimo)",
+      "artist": "Raphael",
+      "year": "c. 1516"
+    },
+    {
+      "file": "crucifixion",
+      "search": "Velázquez Christ Crucified Prado",
+      "title": "Christ Crucified",
+      "artist": "Diego Velázquez",
+      "year": "c. 1632"
+    },
+    {
+      "file": "resurrection",
+      "search": "Piero della Francesca Resurrezione Sansepolcro",
+      "title": "The Resurrection",
+      "artist": "Piero della Francesca",
+      "year": "c. 1465"
+    },
+    {
+      "file": "ascension",
+      "search": "Gustave Doré The Ascension 1879",
+      "title": "The Ascension",
+      "artist": "Gustave Doré",
+      "year": "1879"
+    },
+    {
+      "file": "assumption",
+      "search": "Titian Assumption of the Virgin Frari",
+      "title": "The Assumption of the Virgin",
+      "artist": "Titian",
+      "year": "1516–1518"
+    },
+    {
+      "file": "coronation-virgin",
+      "search": "Velázquez Coronation of the Virgin Prado",
+      "title": "The Coronation of the Virgin",
+      "artist": "Diego Velázquez",
+      "year": "c. 1644"
+    },
+    {
+      "file": "baptism-christ",
+      "search": "Verrocchio Leonardo Baptism of Christ Uffizi",
+      "title": "The Baptism of Christ",
+      "artist": "Andrea del Verrocchio and Leonardo da Vinci",
+      "year": "c. 1475"
+    },
+    {
+      "file": "wedding-cana",
+      "search": "Paolo Veronese Wedding at Cana Louvre",
+      "title": "The Wedding at Cana",
+      "artist": "Paolo Veronese",
+      "year": "1563"
+    },
+    {
+      "file": "sermon-mount",
+      "search": "Carl Bloch Sermon on the Mount",
+      "title": "The Sermon on the Mount",
+      "artist": "Carl Bloch",
+      "year": "1877"
+    },
+    {
+      "file": "transfiguration",
+      "search": "Raphael Transfiguration Vatican",
+      "title": "The Transfiguration",
+      "artist": "Raphael",
+      "year": "1516–1520"
+    },
+    {
+      "file": "madonna-rosary",
+      "search": "Murillo Virgen del Rosario Prado",
+      "title": "Virgin and Child with a Rosary",
+      "artist": "Bartolomé Esteban Murillo",
+      "year": "c. 1650–1655"
+    }
+  ],
+  "books": {
+    "genesis": "creation-of-adam",
+    "exodus": "crossing-red-sea",
+    "leviticus": "scapegoat",
+    "numbers": "brazen-serpent",
+    "deuteronomy": "moses-tablets",
+    "josue": "joshua-sun",
+    "judges": "samson-delilah",
+    "ruth": "ruth-field",
+    "1-kings": "saul-david",
+    "2-kings": "david-harp",
+    "3-kings": "judgment-solomon",
+    "4-kings": "elijah-chariot",
+    "1-paralipomenon": "judgment-solomon",
+    "2-paralipomenon": "judgment-solomon",
+    "1-esdras": "rebuilding-temple",
+    "2-esdras": "rebuilding-temple",
+    "tobias": "tobias-angel",
+    "judith": "judith",
+    "esther": "esther",
+    "job": "job",
+    "psalms": "david-harp",
+    "proverbs": "judgment-solomon",
+    "ecclesiastes": "vanitas",
+    "canticle-of-canticles": "the-beloved",
+    "wisdom": "divine-wisdom",
+    "ecclesiasticus": "divine-wisdom",
+    "isaias": "isaiah-sistine",
+    "jeremias": "jeremiah-lamenting",
+    "lamentations": "jeremiah-lamenting",
+    "baruch": "jeremiah-sistine",
+    "ezechiel": "ezekiel-vision",
+    "daniel": "daniel-lions",
+    "osee": "jeremiah-sistine",
+    "joel": "joel-sistine",
+    "amos": "joel-sistine",
+    "abdias": "joel-sistine",
+    "jonas": "jonah-whale",
+    "micheas": "joel-sistine",
+    "nahum": "jeremiah-sistine",
+    "habacuc": "jeremiah-sistine",
+    "sophonias": "jeremiah-sistine",
+    "aggeus": "zechariah-sistine",
+    "zacharias": "zechariah-sistine",
+    "malachias": "zechariah-sistine",
+    "1-machabees": "maccabeus-triumph",
+    "2-machabees": "maccabeus-triumph",
+    "matthew": "inspiration-matthew",
+    "mark": "storm-galilee",
+    "luke": "annunciation",
+    "john": "last-supper",
+    "acts": "pentecost",
+    "romans": "conversion-paul",
+    "1-corinthians": "paul-writing",
+    "2-corinthians": "paul-writing",
+    "galatians": "paul-writing",
+    "ephesians": "paul-writing",
+    "philippians": "paul-writing",
+    "colossians": "paul-writing",
+    "1-thessalonians": "paul-writing",
+    "2-thessalonians": "paul-writing",
+    "1-timothy": "paul-prison",
+    "2-timothy": "paul-prison",
+    "titus": "paul-prison",
+    "philemon": "paul-prison",
+    "hebrews": "mystic-lamb",
+    "james": "four-apostles",
+    "1-peter": "tears-peter",
+    "2-peter": "tears-peter",
+    "1-john": "john-evangelist",
+    "2-john": "john-evangelist",
+    "3-john": "john-evangelist",
+    "jude": "four-apostles",
+    "apocalypse": "last-judgment"
+  }
+}

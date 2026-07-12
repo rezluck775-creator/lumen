@@ -1,0 +1,661 @@
+{
+  "_readme": "Editable curated map for the How I Feel tab. Each passage: ref = display label (DRC numbering, modern psalm number in parens), book = book file id, ch/v1/v2 = chapter and verse range in Lumen's data, note = why this passage speaks to that state.",
+  "moods": [
+    {
+      "id": "anxious",
+      "label": "Anxious",
+      "sub": "worried, restless",
+      "intro": "The Lord does not scold the anxious heart — He steadies it.",
+      "passages": [
+        {
+          "ref": "Philippians 4:6–7",
+          "book": "philippians",
+          "ch": 4,
+          "v1": 6,
+          "v2": 7,
+          "note": "Paul's whole remedy for anxiety: hand every care to God in prayer, and His peace — beyond understanding — stands guard over your heart."
+        },
+        {
+          "ref": "Matthew 6:25–34",
+          "book": "matthew",
+          "ch": 6,
+          "v1": 25,
+          "v2": 34,
+          "note": "Christ points to the birds and the lilies: your Father already knows what you need, and tomorrow can be left in His hands."
+        },
+        {
+          "ref": "Psalm 22 (23)",
+          "book": "psalms",
+          "ch": 22,
+          "v1": 1,
+          "v2": 6,
+          "note": "The Shepherd psalm. Even in the dark valley there is nothing to fear, for He walks it with you."
+        },
+        {
+          "ref": "1 Peter 5:6–7",
+          "book": "1-peter",
+          "ch": 5,
+          "v1": 6,
+          "v2": 7,
+          "note": "One line to carry through the day: cast all your care upon Him, for He has care of you."
+        }
+      ]
+    },
+    {
+      "id": "grieving",
+      "label": "Grieving",
+      "sub": "mourning a loss",
+      "intro": "Grief is love with nowhere to go — Scripture lets it go toward God.",
+      "passages": [
+        {
+          "ref": "Wisdom 3:1–9",
+          "book": "wisdom",
+          "ch": 3,
+          "v1": 1,
+          "v2": 9,
+          "note": "The souls of the just are in the hand of God. They seemed to die, but they are in peace — this is the Church's oldest consolation."
+        },
+        {
+          "ref": "John 11:21–27",
+          "book": "john",
+          "ch": 11,
+          "v1": 21,
+          "v2": 27,
+          "note": "Jesus meets Martha in her grief and gives not an explanation but Himself: 'I am the resurrection and the life.'"
+        },
+        {
+          "ref": "Apocalypse 21:1–5",
+          "book": "apocalypse",
+          "ch": 21,
+          "v1": 1,
+          "v2": 5,
+          "note": "The end of the story: God shall wipe away all tears, and death shall be no more. Every loss is read backward from here."
+        },
+        {
+          "ref": "Psalm 33 (34):18–20",
+          "book": "psalms",
+          "ch": 33,
+          "v1": 18,
+          "v2": 20,
+          "note": "The Lord is nigh unto them that are of a contrite heart — He does not stand far from the broken."
+        },
+        {
+          "ref": "Matthew 5:4–5",
+          "book": "matthew",
+          "ch": 5,
+          "v1": 4,
+          "v2": 5,
+          "note": "Christ calls mourners blessed — not because loss is good, but because comfort is certain."
+        }
+      ]
+    },
+    {
+      "id": "grateful",
+      "label": "Grateful",
+      "sub": "joyful, blessed",
+      "intro": "Joy doubles when it is given back to the One who gave it.",
+      "passages": [
+        {
+          "ref": "Psalm 102 (103):1–5",
+          "book": "psalms",
+          "ch": 102,
+          "v1": 1,
+          "v2": 5,
+          "note": "Bless the Lord, O my soul — and never forget all He hath done for thee. The great litany of thanksgiving."
+        },
+        {
+          "ref": "Luke 1:46–55",
+          "book": "luke",
+          "ch": 1,
+          "v1": 46,
+          "v2": 55,
+          "note": "The Magnificat. Our Lady shows what gratitude sounds like when it overflows: my soul doth magnify the Lord."
+        },
+        {
+          "ref": "1 Thessalonians 5:16–18",
+          "book": "1-thessalonians",
+          "ch": 5,
+          "v1": 16,
+          "v2": 18,
+          "note": "Rejoice always. Give thanks in all things — this is the will of God for you."
+        },
+        {
+          "ref": "Psalm 99 (100)",
+          "book": "psalms",
+          "ch": 99,
+          "v1": 2,
+          "v2": 5,
+          "note": "A whole psalm made only of gladness: go into His presence with joy, into His courts with praise."
+        }
+      ]
+    },
+    {
+      "id": "tempted",
+      "label": "Tempted",
+      "sub": "struggling with sin",
+      "intro": "Temptation is not defeat. The struggle itself can be offered to God.",
+      "passages": [
+        {
+          "ref": "1 Corinthians 10:13",
+          "book": "1-corinthians",
+          "ch": 10,
+          "v1": 13,
+          "v2": 13,
+          "note": "God is faithful: no temptation is beyond your strength, and with every trial He makes a way out."
+        },
+        {
+          "ref": "Ecclesiasticus 2:1–6",
+          "book": "ecclesiasticus",
+          "ch": 2,
+          "v1": 1,
+          "v2": 6,
+          "note": "When thou comest to the service of God, prepare thy soul for temptation — the struggle means you are on the road, not off it."
+        },
+        {
+          "ref": "Romans 8:1–6",
+          "book": "romans",
+          "ch": 8,
+          "v1": 1,
+          "v2": 6,
+          "note": "After Paul's own confession of the war within (Romans 7), this is the sunrise: there is now no condemnation for those in Christ Jesus."
+        },
+        {
+          "ref": "Ecclesiasticus 15:11–17",
+          "book": "ecclesiasticus",
+          "ch": 15,
+          "v1": 11,
+          "v2": 17,
+          "note": "Sirach's sober reminder that God left man in the hand of his own counsel: the choice before you is real, and so is the grace."
+        },
+        {
+          "ref": "Hebrews 4:15–16",
+          "book": "hebrews",
+          "ch": 4,
+          "v1": 15,
+          "v2": 16,
+          "note": "Christ was tempted in all things like us, without sin — so go boldly to the throne of grace for help."
+        }
+      ]
+    },
+    {
+      "id": "far-from-god",
+      "label": "Far from God",
+      "sub": "distant, dry, cold",
+      "intro": "The road back is shorter than it looks — the Father runs to meet it.",
+      "passages": [
+        {
+          "ref": "Luke 15:11–24",
+          "book": "luke",
+          "ch": 15,
+          "v1": 11,
+          "v2": 24,
+          "note": "The prodigal son. While he was yet a great way off, his father saw him — the whole Gospel in one homecoming."
+        },
+        {
+          "ref": "Psalm 50 (51):3–14",
+          "book": "psalms",
+          "ch": 50,
+          "v1": 3,
+          "v2": 14,
+          "note": "The Miserere, King David's own prayer from the far country: have mercy on me, O God — create a clean heart in me."
+        },
+        {
+          "ref": "Osee 14:2–9",
+          "book": "osee",
+          "ch": 14,
+          "v1": 2,
+          "v2": 9,
+          "note": "Return, O Israel, to the Lord thy God. Through the prophet, God promises: I will heal their breaches, I will love them freely."
+        },
+        {
+          "ref": "James 4:8",
+          "book": "james",
+          "ch": 4,
+          "v1": 8,
+          "v2": 8,
+          "note": "Draw nigh to God, and He will draw nigh to you — distance from God is never His doing."
+        }
+      ]
+    },
+    {
+      "id": "angry",
+      "label": "Angry",
+      "sub": "resentful, wronged",
+      "intro": "Anger is honest — but it must not be given the last word.",
+      "passages": [
+        {
+          "ref": "Ephesians 4:26–32",
+          "book": "ephesians",
+          "ch": 4,
+          "v1": 26,
+          "v2": 32,
+          "note": "Be angry and sin not: let not the sun go down upon your anger. Paul ends where healing begins — kindness and forgiveness."
+        },
+        {
+          "ref": "Ecclesiasticus 28:1–7",
+          "book": "ecclesiasticus",
+          "ch": 28,
+          "v1": 1,
+          "v2": 7,
+          "note": "He that seeks revenge will find it from the Lord instead. Remember thy last things, and let enmity cease."
+        },
+        {
+          "ref": "Matthew 5:21–24",
+          "book": "matthew",
+          "ch": 5,
+          "v1": 21,
+          "v2": 24,
+          "note": "Christ sets reconciliation before worship itself: leave thy offering at the altar and first be reconciled to thy brother."
+        },
+        {
+          "ref": "Psalm 36 (37):7–11",
+          "book": "psalms",
+          "ch": 36,
+          "v1": 7,
+          "v2": 11,
+          "note": "Cease from anger and leave fury behind: the psalmist's counsel when the unjust seem to prosper."
+        }
+      ]
+    },
+    {
+      "id": "tired",
+      "label": "Tired",
+      "sub": "burned out, weary",
+      "intro": "Rest is not weakness. It is an invitation He gives by name.",
+      "passages": [
+        {
+          "ref": "Matthew 11:28–30",
+          "book": "matthew",
+          "ch": 11,
+          "v1": 28,
+          "v2": 30,
+          "note": "Come to me, all you that labour and are burdened, and I will refresh you. The gentlest sentence in the Gospels."
+        },
+        {
+          "ref": "Isaias 40:28–31",
+          "book": "isaias",
+          "ch": 40,
+          "v1": 28,
+          "v2": 31,
+          "note": "The everlasting God does not faint. They that hope in the Lord shall renew their strength and mount up with wings like eagles."
+        },
+        {
+          "ref": "Psalm 126 (127):1–2",
+          "book": "psalms",
+          "ch": 126,
+          "v1": 1,
+          "v2": 2,
+          "note": "Unless the Lord build the house, the builders labour in vain — and He gives sleep to His beloved. Striving alone was never the plan."
+        },
+        {
+          "ref": "3 Kings 19:4–8",
+          "book": "3-kings",
+          "ch": 19,
+          "v1": 4,
+          "v2": 8,
+          "note": "Elias, burned out under the juniper tree, is not rebuked — an angel brings him food and lets him sleep. God tends the exhausted before He instructs them."
+        }
+      ]
+    },
+    {
+      "id": "afraid-future",
+      "label": "Afraid of the future",
+      "sub": "uncertain, unsettled",
+      "intro": "The future is unknown to you, not to Him.",
+      "passages": [
+        {
+          "ref": "Jeremias 29:11–14",
+          "book": "jeremias",
+          "ch": 29,
+          "v1": 11,
+          "v2": 14,
+          "note": "I know the thoughts that I think towards you — thoughts of peace and not of affliction, to give you an end and patience."
+        },
+        {
+          "ref": "Matthew 6:31–34",
+          "book": "matthew",
+          "ch": 6,
+          "v1": 31,
+          "v2": 34,
+          "note": "Be not solicitous for tomorrow. Seek first the kingdom, and the rest will be added — one day's trouble at a time."
+        },
+        {
+          "ref": "Josue 1:5–9",
+          "book": "josue",
+          "ch": 1,
+          "v1": 5,
+          "v2": 9,
+          "note": "God's charge to Josue on the edge of the unknown: take courage and be strong, for the Lord thy God is with thee wheresoever thou goest."
+        },
+        {
+          "ref": "Romans 8:35–39",
+          "book": "romans",
+          "ch": 8,
+          "v1": 35,
+          "v2": 39,
+          "note": "Neither death nor life nor things to come can separate us from the love of God. Whatever comes, this holds."
+        }
+      ]
+    },
+    {
+      "id": "finances",
+      "label": "Struggling financially",
+      "sub": "pressed, providing",
+      "intro": "Providence is not a theory — it is a promise made to those who ask for bread.",
+      "passages": [
+        {
+          "ref": "Matthew 6:19–21, 25–34",
+          "book": "matthew",
+          "ch": 6,
+          "v1": 19,
+          "v2": 34,
+          "note": "Lay up treasure where it cannot rust, and then hear the promise: your heavenly Father knoweth that you have need of all these things."
+        },
+        {
+          "ref": "Philippians 4:11–13",
+          "book": "philippians",
+          "ch": 4,
+          "v1": 11,
+          "v2": 13,
+          "note": "Paul learned contentment in plenty and in need alike — I can do all things in him who strengtheneth me."
+        },
+        {
+          "ref": "Proverbs 3:5–10",
+          "book": "proverbs",
+          "ch": 3,
+          "v1": 5,
+          "v2": 10,
+          "note": "Trust in the Lord with all thy heart and lean not on thine own prudence — honour Him first, and He will steady the rest."
+        },
+        {
+          "ref": "Psalm 36 (37):23–26",
+          "book": "psalms",
+          "ch": 36,
+          "v1": 23,
+          "v2": 26,
+          "note": "I have been young and now am old, and I have not seen the just forsaken, nor his seed seeking bread."
+        }
+      ]
+    },
+    {
+      "id": "new-beginning",
+      "label": "Starting something new",
+      "sub": "a venture, a chapter",
+      "intro": "Begin on your knees, and the work begins twice blessed.",
+      "passages": [
+        {
+          "ref": "Josue 1:1–9",
+          "book": "josue",
+          "ch": 1,
+          "v1": 1,
+          "v2": 9,
+          "note": "A new leader, a new land, and one command repeated three times: take courage — the Lord goes with you into what is next."
+        },
+        {
+          "ref": "Proverbs 16:3",
+          "book": "proverbs",
+          "ch": 16,
+          "v1": 3,
+          "v2": 3,
+          "note": "Lay open thy works to the Lord, and thy thoughts shall be directed. Commit the plan before you build it."
+        },
+        {
+          "ref": "Colossians 3:23–24",
+          "book": "colossians",
+          "ch": 3,
+          "v1": 23,
+          "v2": 24,
+          "note": "Whatsoever you do, do it from the heart, as to the Lord — the surest way to keep any new work from becoming hollow."
+        },
+        {
+          "ref": "Psalm 89 (90):16–17",
+          "book": "psalms",
+          "ch": 89,
+          "v1": 16,
+          "v2": 17,
+          "note": "Moses' prayer over every undertaking: direct thou the works of our hands over us."
+        }
+      ]
+    },
+    {
+      "id": "doubting",
+      "label": "Doubting",
+      "sub": "faith feels thin",
+      "intro": "Doubt brought honestly to Christ has always been answered gently.",
+      "passages": [
+        {
+          "ref": "Mark 9:16–23",
+          "book": "mark",
+          "ch": 9,
+          "v1": 16,
+          "v2": 23,
+          "note": "The most honest prayer in the Gospels, from a desperate father: I do believe, Lord — help my unbelief."
+        },
+        {
+          "ref": "John 20:24–29",
+          "book": "john",
+          "ch": 20,
+          "v1": 24,
+          "v2": 29,
+          "note": "Thomas doubted, and Christ did not shame him — He showed him His hands, then blessed all who believe without seeing."
+        },
+        {
+          "ref": "Hebrews 11:1–6",
+          "book": "hebrews",
+          "ch": 11,
+          "v1": 1,
+          "v2": 6,
+          "note": "Faith is the substance of things hoped for. The great definition, followed by the promise that God rewards them that seek Him."
+        },
+        {
+          "ref": "Matthew 14:28–33",
+          "book": "matthew",
+          "ch": 14,
+          "v1": 28,
+          "v2": 33,
+          "note": "Peter sinks the moment he watches the wind instead of Christ — and even then, Jesus immediately stretched forth His hand."
+        }
+      ]
+    },
+    {
+      "id": "lonely",
+      "label": "Lonely",
+      "sub": "unseen, alone",
+      "intro": "You are more thoroughly known than you have ever been alone.",
+      "passages": [
+        {
+          "ref": "Psalm 138 (139):1–10",
+          "book": "psalms",
+          "ch": 138,
+          "v1": 1,
+          "v2": 10,
+          "note": "Lord, thou hast known me — whither shall I go from thy spirit? There is no place, bright or dark, where He is not already."
+        },
+        {
+          "ref": "Matthew 28:18–20",
+          "book": "matthew",
+          "ch": 28,
+          "v1": 18,
+          "v2": 20,
+          "note": "The last words of the Gospel: behold, I am with you all days, even to the consummation of the world."
+        },
+        {
+          "ref": "1 Kings (1 Samuel) 16:1–13",
+          "book": "1-kings",
+          "ch": 16,
+          "v1": 1,
+          "v2": 13,
+          "note": "David, the forgotten youngest brother out with the sheep, was the one God saw: man looketh on the face, but the Lord beholdeth the heart."
+        },
+        {
+          "ref": "3 Kings 19:9–13",
+          "book": "3-kings",
+          "ch": 19,
+          "v1": 9,
+          "v2": 13,
+          "note": "Elias, certain he is the last one left, finds God not in the wind or fire but in a whistling of gentle air."
+        }
+      ]
+    },
+    {
+      "id": "forgiveness",
+      "label": "Seeking forgiveness",
+      "sub": "contrite, ashamed",
+      "intro": "No sin outruns mercy. Contrition is already the door opening.",
+      "passages": [
+        {
+          "ref": "Psalm 50 (51):3–14",
+          "book": "psalms",
+          "ch": 50,
+          "v1": 3,
+          "v2": 14,
+          "note": "The Miserere — the Church's own act of contrition for three thousand years. A contrite and humbled heart God does not despise."
+        },
+        {
+          "ref": "1 John 1:8–9",
+          "book": "1-john",
+          "ch": 1,
+          "v1": 8,
+          "v2": 9,
+          "note": "If we confess our sins, He is faithful and just to forgive — the promise that stands behind every confession."
+        },
+        {
+          "ref": "Luke 23:39–43",
+          "book": "luke",
+          "ch": 23,
+          "v1": 39,
+          "v2": 43,
+          "note": "The good thief asked with his last breath and received paradise the same day. It is never too late to turn."
+        },
+        {
+          "ref": "Isaias 1:18",
+          "book": "isaias",
+          "ch": 1,
+          "v1": 18,
+          "v2": 18,
+          "note": "If your sins be as scarlet, they shall be made white as snow — God's own invitation to come and argue the case."
+        }
+      ]
+    },
+    {
+      "id": "celebrating",
+      "label": "Celebrating",
+      "sub": "thankful for a blessing",
+      "intro": "Name the blessing aloud, and give the glory where it belongs.",
+      "passages": [
+        {
+          "ref": "Psalm 99 (100)",
+          "book": "psalms",
+          "ch": 99,
+          "v1": 2,
+          "v2": 5,
+          "note": "Sing joyfully to God, all the earth. The doorway psalm for a day when thanks wants to be loud."
+        },
+        {
+          "ref": "Tobias 12:6–7",
+          "book": "tobias",
+          "ch": 12,
+          "v1": 6,
+          "v2": 7,
+          "note": "The angel Raphael's parting instruction: bless the God of heaven before all the living, for He hath shewn His mercy to you."
+        },
+        {
+          "ref": "Psalm 115 (116):3–5",
+          "book": "psalms",
+          "ch": 115,
+          "v1": 3,
+          "v2": 5,
+          "note": "What shall I render to the Lord for all He hath rendered to me? I will take the chalice of salvation and call upon His name."
+        },
+        {
+          "ref": "Luke 17:11–19",
+          "book": "luke",
+          "ch": 17,
+          "v1": 11,
+          "v2": 19,
+          "note": "Ten lepers were healed; one returned to give thanks. Celebration completed the miracle."
+        }
+      ]
+    },
+    {
+      "id": "sick",
+      "label": "Sick or in pain",
+      "sub": "suffering in body",
+      "intro": "Christ never met sickness with indifference — and He keeps company with the suffering still.",
+      "passages": [
+        {
+          "ref": "James 5:13–16",
+          "book": "james",
+          "ch": 5,
+          "v1": 13,
+          "v2": 16,
+          "note": "Is any man sick among you? Let him bring in the priests, and let them pray over him — the scriptural root of the Anointing of the Sick."
+        },
+        {
+          "ref": "Psalm 40 (41):2–5",
+          "book": "psalms",
+          "ch": 40,
+          "v1": 2,
+          "v2": 5,
+          "note": "The Lord help him on his bed of sorrow — a psalm written from the sickbed, for the sickbed."
+        },
+        {
+          "ref": "2 Corinthians 12:7–10",
+          "book": "2-corinthians",
+          "ch": 12,
+          "v1": 7,
+          "v2": 10,
+          "note": "Paul begged three times for his thorn to be taken. The answer he received holds for every unhealed thing: my grace is sufficient for thee."
+        },
+        {
+          "ref": "Matthew 8:14–17",
+          "book": "matthew",
+          "ch": 8,
+          "v1": 14,
+          "v2": 17,
+          "note": "He took our infirmities and bore our diseases — Christ's healings were never distant miracles but personal visits."
+        }
+      ]
+    },
+    {
+      "id": "decision",
+      "label": "Making a decision",
+      "sub": "at a crossroads",
+      "intro": "Wisdom is promised — not to the clever, but to those who ask.",
+      "passages": [
+        {
+          "ref": "James 1:5–6",
+          "book": "james",
+          "ch": 1,
+          "v1": 5,
+          "v2": 6,
+          "note": "If any of you want wisdom, let him ask of God, who giveth to all abundantly and upbraideth not."
+        },
+        {
+          "ref": "Proverbs 3:5–6",
+          "book": "proverbs",
+          "ch": 3,
+          "v1": 5,
+          "v2": 6,
+          "note": "Trust in the Lord with all thy heart: in all thy ways think on Him, and He will direct thy steps."
+        },
+        {
+          "ref": "Ecclesiasticus 37:15–20",
+          "book": "ecclesiasticus",
+          "ch": 37,
+          "v1": 15,
+          "v2": 20,
+          "note": "In all thy works let the true word go before thee, and steady counsel before every action — Sirach's practical checklist for a hard choice."
+        },
+        {
+          "ref": "Psalm 24 (25):4–9",
+          "book": "psalms",
+          "ch": 24,
+          "v1": 4,
+          "v2": 9,
+          "note": "Shew, O Lord, thy ways to me, and teach me thy paths. The psalm to pray while the answer is still unclear."
+        }
+      ]
+    }
+  ]
+}

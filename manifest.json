@@ -1,0 +1,16 @@
+{
+  "name": "Lumen — Douay-Rheims Bible",
+  "short_name": "Lumen",
+  "description": "A quiet place to read the Douay-Rheims Bible, pray the Rosary, and find Scripture for the heart's seasons. Fully offline.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f3ead8",
+  "theme_color": "#f3ead8",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

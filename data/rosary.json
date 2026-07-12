@@ -1,0 +1,77 @@
+{
+  "days": {
+    "0": "glorious", "1": "joyful", "2": "sorrowful", "3": "glorious",
+    "4": "luminous", "5": "sorrowful", "6": "joyful"
+  },
+  "sets": [
+    {
+      "id": "joyful",
+      "name": "The Joyful Mysteries",
+      "days": "Mondays & Saturdays",
+      "mysteries": [
+        { "name": "The Annunciation", "fruit": "Humility",
+          "book": "luke", "ch": 1, "v1": 30, "v2": 33, "art": "annunciation" },
+        { "name": "The Visitation", "fruit": "Love of Neighbour",
+          "book": "luke", "ch": 1, "v1": 41, "v2": 45, "art": "visitation" },
+        { "name": "The Nativity", "fruit": "Poverty of Spirit",
+          "book": "luke", "ch": 2, "v1": 6, "v2": 11, "art": "adoration-shepherds" },
+        { "name": "The Presentation in the Temple", "fruit": "Obedience",
+          "book": "luke", "ch": 2, "v1": 27, "v2": 32, "art": "simeon-temple" },
+        { "name": "The Finding in the Temple", "fruit": "Joy in Finding Jesus",
+          "book": "luke", "ch": 2, "v1": 46, "v2": 49, "art": "finding-temple" }
+      ]
+    },
+    {
+      "id": "sorrowful",
+      "name": "The Sorrowful Mysteries",
+      "days": "Tuesdays & Fridays",
+      "mysteries": [
+        { "name": "The Agony in the Garden", "fruit": "Contrition",
+          "book": "matthew", "ch": 26, "v1": 38, "v2": 39, "art": "gethsemane" },
+        { "name": "The Scourging at the Pillar", "fruit": "Purity",
+          "book": "john", "ch": 19, "v1": 1, "v2": 3, "art": "flagellation" },
+        { "name": "The Crowning with Thorns", "fruit": "Moral Courage",
+          "book": "matthew", "ch": 27, "v1": 27, "v2": 30, "art": "crowning-thorns" },
+        { "name": "The Carrying of the Cross", "fruit": "Patience",
+          "book": "luke", "ch": 23, "v1": 26, "v2": 28, "art": "way-calvary" },
+        { "name": "The Crucifixion", "fruit": "Perseverance",
+          "book": "luke", "ch": 23, "v1": 44, "v2": 46, "art": "crucifixion" }
+      ]
+    },
+    {
+      "id": "glorious",
+      "name": "The Glorious Mysteries",
+      "days": "Wednesdays & Sundays",
+      "mysteries": [
+        { "name": "The Resurrection", "fruit": "Faith",
+          "book": "matthew", "ch": 28, "v1": 5, "v2": 7, "art": "resurrection" },
+        { "name": "The Ascension", "fruit": "Hope",
+          "book": "acts", "ch": 1, "v1": 9, "v2": 11, "art": "ascension" },
+        { "name": "The Descent of the Holy Spirit", "fruit": "Love of God",
+          "book": "acts", "ch": 2, "v1": 1, "v2": 4, "art": "pentecost" },
+        { "name": "The Assumption of Mary", "fruit": "Grace of a Happy Death",
+          "book": "canticle-of-canticles", "ch": 2, "v1": 10, "v2": 12, "art": "assumption" },
+        { "name": "The Coronation of Mary", "fruit": "Trust in Mary's Intercession",
+          "book": "judith", "ch": 15, "v1": 10, "v2": 11, "art": "coronation-virgin" }
+      ]
+    },
+    {
+      "id": "luminous",
+      "name": "The Luminous Mysteries",
+      "days": "Thursdays",
+      "mysteries": [
+        { "name": "The Baptism in the Jordan", "fruit": "Openness to the Holy Spirit",
+          "book": "matthew", "ch": 3, "v1": 16, "v2": 17, "art": "baptism-christ" },
+        { "name": "The Wedding at Cana", "fruit": "To Jesus through Mary",
+          "book": "john", "ch": 2, "v1": 3, "v2": 5, "art": "wedding-cana" },
+        { "name": "The Proclamation of the Kingdom", "fruit": "Repentance & Trust in God",
+          "book": "mark", "ch": 1, "v1": 14, "v2": 15, "art": "sermon-mount" },
+        { "name": "The Transfiguration", "fruit": "Desire for Holiness",
+          "book": "matthew", "ch": 17, "v1": 1, "v2": 2, "art": "transfiguration" },
+        { "name": "The Institution of the Eucharist", "fruit": "Adoration",
+          "book": "matthew", "ch": 26, "v1": 26, "v2": 28, "art": "last-supper" }
+      ]
+    }
+  ],
+  "closingPrayer": "Let us pray: O God, whose only-begotten Son, by his life, death, and resurrection, has purchased for us the rewards of eternal life; grant, we beseech thee, that meditating upon these mysteries of the most holy Rosary of the Blessed Virgin Mary, we may imitate what they contain and obtain what they promise, through the same Christ our Lord. Amen."
+}
